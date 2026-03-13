@@ -1,0 +1,103 @@
+﻿<Window x:Class="ChatAI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ChatAI" FontWeight="SemiBold" FontSize="20px"
+        Icon="/Resources/Images/Frame.ico"
+        xmlns:svg1="http://sharpvectors.codeplex.com/svgc/"
+        Height="450"
+        Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <!-- Sidebar -->
+            <ColumnDefinition Width="200"/>
+            <!-- Main content -->
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Sidebar -->
+
+        <StackPanel Grid.Column="0" Background="#E5E7EB">
+            <!-- Button 1: New Chat -->
+            <Button Background="Transparent" BorderBrush="Transparent">
+                <StackPanel Background="#4F46E5" Height="48" Width="327" Orientation="Horizontal">
+                    <svg1:SvgViewbox Source="Resources/Images/i.svg" 
+                             Width="24" Height="24" 
+                             Margin="16,0,8,0"
+                             VerticalAlignment="Center"/>
+                    <TextBlock Text="New Chat" 
+                       FontSize="16"
+                       VerticalAlignment="Center"
+                       Foreground="White"/>
+                </StackPanel>
+            </Button>
+
+            <!-- Button 2: Empty Message -->
+            <Button Margin="0,100,0,0" HorizontalAlignment="Center" Background="Transparent" BorderBrush="Transparent">
+                <StackPanel Height="48" Width="327" Orientation="Horizontal">
+                    <svg1:SvgViewbox Source="Resources/Images/Chat.svg" 
+                             Width="24" Height="24" 
+                             Margin="16,0,8,0"
+                             VerticalAlignment="Center"/>
+                    <TextBlock Text="No chats yet. Start a new conversation!" 
+                       FontSize="16px"
+                       Foreground="Gray"/>
+                </StackPanel>
+            </Button>
+
+        </StackPanel>
+
+        <!-- Main Content -->
+        <Grid Grid.Column="1" Name="MainContentGrid" Background="White">
+            <StackPanel Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <!-- Image -->
+                <Image Source="Resources/Images/Frame.svg" 
+               Width="100" Height="100" 
+               Margin="0,0,0,16"/>
+
+                <!-- TextBlock -->
+                <TextBlock Text="How can I help you today?" 
+                   Foreground="#1F2937" 
+                   FontSize="30" 
+                   FontWeight="SemiBold" 
+                   TextAlignment="Center"/>
+            </StackPanel>
+            <Grid Grid.Column="2" Background="White">
+                <StackPanel Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center">
+
+                    <!-- Row 1 -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button Width="200" Height="60" Background="White" Foreground="Black" FontSize="16">
+                            Explain Quantum Computing
+                        </Button>
+                        <Button Width="200" Height="60" Background="White" Foreground="Black" FontSize="16">
+                            Write a Poem about AI
+                        </Button>
+                    </StackPanel>
+
+                    <!-- Row 2 -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                        <Button Width="200" Height="60" Background="White" Foreground="Black" FontSize="16">
+                            Generate a Story Plot
+                        </Button>
+                        <Button Width="200" Height="60" Background="White" Foreground="Black" FontSize="16">
+                            Solve a Math Problem
+                        </Button>
+                    </StackPanel>
+
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Grid>
+    <!--<Grid>
+        
+        --><!--<ContentControl prism:RegionManager.RegionName="MainRegion"
+                        Grid.Column="1"/>-->
+        <!-- Sidebar -->
+        <!--<StackPanel Background="#2D2D30" Grid.Column="0">
+            <Button Content="Home"  />
+            <Button Content="Settings" />
+           
+        </StackPanel>--><!--
+
+    </Grid>-->
+</Window>

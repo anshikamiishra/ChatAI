@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Anshika Project\\ChatAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\views\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\viewmodel\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AnshikaMishra\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\views\\navigationview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\views\\navigationview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\views\\navigationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\views\\navigationview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\views\\homeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\views\\homeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|z:\\anshika project\\chatai\\chatai\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{604E61CB-B77F-4850-A758-5A5310B3414D}|ChatAI\\ChatAI.csproj|solutionrelative:chatai\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\App.xaml",
+              "RelativeDocumentMoniker": "ChatAI\\App.xaml",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\App.xaml",
+              "RelativeToolTip": "ChatAI\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T09:25:02.326Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ChatAI\\App.xaml.cs",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\App.xaml.cs",
+              "RelativeToolTip": "ChatAI\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T08:48:10.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\AnshikaMishra\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\AnshikaMishra\\AppData\\Local\\Temp\\.vsdbgsrc\\3714f74b82eacc6cf8dcf1e32980b0908d4f8b447d25d4eb08ff1424a7b57c02\\ResourcePart.cs [Read Only]",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAC4AAAAkAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:50:27.934Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ChatAI\\MainWindow.xaml",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\MainWindow.xaml",
+              "RelativeToolTip": "ChatAI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T08:43:35.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "packages.config",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\packages.config",
+              "RelativeDocumentMoniker": "ChatAI\\packages.config",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\packages.config",
+              "RelativeToolTip": "ChatAI\\packages.config",
+              "ViewState": "AgIAAAMAAAAAxT0AU4j7vwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-13T09:44:15.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ChatAI\\MainWindow.xaml.cs",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ChatAI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T08:43:32.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeView.xaml",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\HomeView.xaml",
+              "RelativeDocumentMoniker": "ChatAI\\Views\\HomeView.xaml",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\HomeView.xaml",
+              "RelativeToolTip": "ChatAI\\Views\\HomeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T08:53:10.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindowViewmodel.cs",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\ViewModel\\MainWindowViewmodel.cs",
+              "RelativeDocumentMoniker": "ChatAI\\ViewModel\\MainWindowViewmodel.cs",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\ViewModel\\MainWindowViewmodel.cs",
+              "RelativeToolTip": "ChatAI\\ViewModel\\MainWindowViewmodel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:17:03.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavigationView.xaml.cs",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\NavigationView.xaml.cs",
+              "RelativeDocumentMoniker": "ChatAI\\Views\\NavigationView.xaml.cs",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\NavigationView.xaml.cs",
+              "RelativeToolTip": "ChatAI\\Views\\NavigationView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:53:16.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NavigationView.xaml",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\NavigationView.xaml",
+              "RelativeDocumentMoniker": "ChatAI\\Views\\NavigationView.xaml",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\NavigationView.xaml",
+              "RelativeToolTip": "ChatAI\\Views\\NavigationView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T08:53:56.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeView.xaml.cs",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\HomeView.xaml.cs",
+              "RelativeDocumentMoniker": "ChatAI\\Views\\HomeView.xaml.cs",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Views\\HomeView.xaml.cs",
+              "RelativeToolTip": "ChatAI\\Views\\HomeView.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:35:13.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "ChatAI\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "Z:\\Anshika Project\\ChatAI\\ChatAI\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "ChatAI\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:54:13.922Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
